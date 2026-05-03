@@ -1,0 +1,17 @@
+# Data — too large for git
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Outputs (track results CSV/PNG, ignore intermediate)
+data/derived/
+
+# Notebook outputs (optional — comment out if you want outputs in repo)
+# *.ipynb_checkpoints
