@@ -1,5 +1,5 @@
 metric,value
-split_half_rho,0.9529239892399096
-spearman_brown_corrected,0.9758946016232752
+split_half_rho,0.9502430927009028
+spearman_brown_corrected,0.9744868178303923
 peak_window_tmin_ms,100.0
 peak_window_tmax_ms,200.0
